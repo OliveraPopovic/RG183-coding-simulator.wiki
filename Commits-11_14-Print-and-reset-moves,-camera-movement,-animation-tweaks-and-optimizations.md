@@ -8,6 +8,6 @@ Planned changes:
 * some kind of animation when the figurine wanders off of the tiles
 
 A look at the new features:
-* [After adding the print and reset option](https://streamable.com/esf8c6)
-* [After adding new camera movement](https://streamable.com/gc65qv)
-* [All changes (with added animation and optimization tweaks)](https://streamable.com/nmrxne)
+* [After adding the print and reset option](https://youtu.be/SthTZ8ByhQg)
+* [After adding new camera movement](https://youtu.be/uLSM9DeaAF4)
+* [All changes (with added animation and optimization tweaks)](https://youtu.be/HXDh1JRqepQ)
