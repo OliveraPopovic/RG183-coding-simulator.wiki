@@ -4,6 +4,3 @@ In the previous iterations of the program, in order to make the figure move you 
 - Special tiles were added. These tiles need to be activated by pressing the "e" key when the figure is positioned on them
 - All special tiles need to be activated in order for a level to be completed
 - A very basic level was added to show these new features 
-- Upgraded my video capture :)
-
-Example level: [Simple Level 1](https://streamable.com/ty4dmo)
